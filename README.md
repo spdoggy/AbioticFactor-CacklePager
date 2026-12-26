@@ -7,7 +7,6 @@ Abiotic Factor Custom Pager Solution for Cackles to use, edit, re-distribute, an
 - Hyena Pager Mod Image by Sumeet Moghe, CC BY-SA 3.0, via Wikimedia Commons
 https://commons.wikimedia.org/wiki/File:Striped_Hyena_Adult.jpg
 
-
 - YeenWaveIcon Icon inspired by Caro Asercion, CC BY-SA 3.0, via Wikimedia Commons
 https://commons.wikimedia.org/wiki/File:243_Hieno.svg
 Along with a re-creation of the original Abiotic Factor Scientist Waving Icon poorly traced by SpDoggy
